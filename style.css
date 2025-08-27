@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "cairo", sans-serif;
+    background-color: #E0F1E7;
+}
+
+form {
+    height: 100vh;
+}
+
+h2 {
+    margin: 0;
+}
+
+.contact_us {
+    position: absolute;
+    padding: 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    border-radius: 10px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+label {
+    display: block;
+    padding: 5px 1px;
+    font-size: 12px;
+    color: gray;
+    font-weight: bold;
+}
+
+.name {
+    display: flex;
+    flex-wrap: row nowrap;
+    justify-content: space-between;
+}
+
+.name input {
+    width: 274px;
+}
+
+input {
+    border: 1px solid gray;
+    border-radius: 5px;
+    height: 35px;
+    padding-left: 10px;
+    caret-color: #0C7D69;
+}
+
+.radio label,
+.checked label {
+    display: inline;
+}
+
+.message input,
+.email input {
+    width: 100%;
+}
+
+.message input {
+    height: 100px;
+}
+
+.type {
+    display: flex;
+    border: 1px solid gray;
+    width: 49%;
+    border-radius: 5px;
+    align-items: center;
+}
+
+.radio {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+}
+
+.type input {
+    margin: 2px 10px 2px 15px;
+    accent-color: #0C7D69;
+}
+
+.checked {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.checked input {
+    margin-right: 10px;
+    accent-color: #0C7D69;
+}
+
+.submit {
+    background-color: #0C7D69;
+    color: white;
+    cursor: pointer;
+}
+
+div label::after{
+    content: "*";
+    color: #0C7D69;
+    padding-left: 5px;
+}
+
+.type label::after{
+    content: "";
+}
+
+input:hover ,.type:hover{
+    border-color: #0C7D69;
+}
+
+input:focus{
+    border: 2px solid #0C7D69;
+    outline: none;
+}
